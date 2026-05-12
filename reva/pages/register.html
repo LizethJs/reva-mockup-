@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RËVA | Registro</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body style="display:flex; align-items:center; justify-content:center; height:100vh; background:#f0f0f0;">
+    <div style="background:white; padding:40px; border-radius:25px; box-shadow:0 20px 40px rgba(0,0,0,0.1); width:350px; text-align:center;">
+        <h2 style="margin-bottom:25px; letter-spacing:2px;">ÚNETE A RËVA</h2>
+        <form id="regForm">
+            <input type="text" placeholder="Nombre completo" required style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:8px;">
+            <input type="email" placeholder="Email" required style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:8px;">
+            <input type="password" placeholder="Contraseña" required style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:8px;">
+            <button type="submit" class="cta" style="width:100%; margin-top:15px; border:none;">CREAR CUENTA</button>
+        </form>
+    </div>
+    <script>
+        document.getElementById('regForm').onsubmit = (e) => {
+            e.preventDefault();
+            alert("¡Cuenta creada con éxito!");
+            window.location.href = "login.html";
+        };
+    </script>
+</body>
+</html>

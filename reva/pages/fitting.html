@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RËVA | Probador Virtual</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+</head>
+<body class="studio-bg">
+
+    <div class="mirror-layout">
+        <section class="mirror-frame">
+            <video id="input_video" style="display:none"></video>
+            <canvas id="output_canvas"></canvas>
+            <div style="position:absolute; bottom:20px; width:100%; text-align:center; font-size:0.5rem; letter-spacing:5px; opacity:0.3;">
+                RËVA SENSORY SYSTEM ACTIVE
+            </div>
+        </section>
+
+        <aside class="side-panel">
+            <h2 style="font-family:'Cormorant Garamond'; font-size:2.5rem; font-style:italic; margin-bottom:20px;">Atelier</h2>
+            
+            <div class="garment-option" onclick="changeCloth('ropa1.png')">
+                <p>01. Camisa Esencial</p>
+            </div>
+
+            <div class="garment-option" onclick="changeCloth('ropa2.png')">
+                <p>02. Chaqueta Designer</p>
+            </div>
+
+            <a href="../index.html" style="color:gray; text-decoration:none; font-size:0.7rem; margin-top:40px;">VOLVER AL INICIO</a>
+        </aside>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>
